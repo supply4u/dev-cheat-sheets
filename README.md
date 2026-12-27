@@ -8,6 +8,8 @@ Short, practical references for the things I kept looking up. Plain Markdown, so
 | [chmod](chmod.md) | Octal and symbolic modes, and which one to use |
 | [Cron](cron.md) | Common schedules and the mistakes that stop jobs running |
 | [HTTP status codes](http-status-codes.md) | What each code means and which one to return |
+| [TypeScript](typescript.md) | Utility types, narrowing, discriminated unions, and `satisfies` |
+| [Zod](zod.md) | Schemas, `z.infer`, `safeParse`, and `optional` vs `nullable` |
 
 ## Quick answers
 
